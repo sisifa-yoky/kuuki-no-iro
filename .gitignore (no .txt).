@@ -1,0 +1,16 @@
+
+# Environment variables
+.env
+.env.*
+
+# Firebase private credentials
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+firebase-adminsdk-*.json
+
+# Firebase local files
+.firebase/
+firebase-debug.log
+
+# System files
+.DS_Store

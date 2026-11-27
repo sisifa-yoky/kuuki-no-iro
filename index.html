@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>空気の色</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#" id="homeNav">空気の色</a>
+    <nav>
+      <button id="roomNav">ROOM</button>
+      <button id="archiveNav">ARCHIVE</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="entry" class="page active">
+      <div class="opening-colours"></div>
+      <div class="opening-content">
+        <p class="eyebrow">A SHARED SPACE</p>
+        <h1>空気の色</h1>
+        <p class="opening-sub">ここにいる人たちの、今の色。</p>
+        <button id="enter" class="enter-button">部屋に入る <span>↗</span></button>
+      </div>
+      <p class="opening-note">NO WORDS NEEDED.</p>
+    </section>
+
+    <section id="room" class="page">
+      <div class="room-top">
+        <div>
+          <p class="eyebrow">THE ROOM</p>
+          <h2>今、この場所にある色。</h2>
+        </div>
+        <p id="participantCount">0 PEOPLE</p>
+      </div>
+
+      <div id="field"></div>
+
+      <div class="controls">
+        <div class="control-heading">
+          <span>01 / COLOUR</span>
+          <span>今の自分の色を選ぶ</span>
+        </div>
+
+        <div id="themes" class="themes">
+          <button class="theme" data-color="#7C9BCE" data-name="悲しみ" style="--swatch:#7C9BCE">悲しみ</button>
+          <button class="theme" data-color="#E78C78" data-name="怒り" style="--swatch:#E78C78">怒り</button>
+          <button class="theme" data-color="#D9A6C8" data-name="希望" style="--swatch:#D9A6C8">希望</button>
+          <button class="theme" data-color="#E8D18B" data-name="喜び" style="--swatch:#E8D18B">喜び</button>
+          <button class="theme" data-color="#8DAF91" data-name="嫉妬" style="--swatch:#8DAF91">嫉妬</button>
+          <button class="theme" data-color="#77718F" data-name="無" style="--swatch:#77718F">無</button>
+        </div>
+
+        <div class="custom-row">
+          <label class="color-picker">
+            <input type="color" id="color" value="#C49AD8">
+            <span>＋ 色をつくる</span>
+          </label>
+          <input id="colorName" type="text" maxlength="16" placeholder="色に名前をつける">
+          <button id="addColor">追加 ↗</button>
+        </div>
+
+        <div class="control-heading intensity-heading">
+          <span>02 / INTENSITY</span>
+          <span id="emotionLabel">ふつう</span>
+        </div>
+        <input id="intensity" type="range" min="1" max="5" value="3">
+
+        <button id="leave" class="leave-button">部屋を出る</button>
+      </div>
+    </section>
+
+    <section id="archive" class="page">
+      <div class="archive-top">
+        <p class="eyebrow">COLOUR ARCHIVE</p>
+        <h2>残っていく色。</h2>
+        <p>ここに残された色は、消えない。</p>
+      </div>
+
+      <div id="dates" class="dates"></div>
+
+      <div class="archive-summary">
+        <h3 id="dateTitle"></h3>
+        <span id="archiveCount">0 CONTRIBUTIONS</span>
+      </div>
+
+      <div id="swatches" class="swatches"></div>
+
+      <div class="hours-wrap">
+        <p class="eyebrow">THROUGH THE DAY</p>
+        <div id="hours"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
