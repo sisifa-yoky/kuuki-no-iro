@@ -5,9 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>空気の色</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -23,19 +25,22 @@
   <main>
     <section id="entry" class="page active">
       <div class="opening-colours"></div>
+
       <div class="opening-content">
-        <p class="eyebrow">A SHARED SPACE</p>
+        <p class="eyebrow">A PLACE TO FEEL</p>
         <h1>空気の色</h1>
         <p class="opening-sub">ここにいる人たちの、今の色。</p>
-        <button id="enter" class="enter-button">部屋に入る <span>↗</span></button>
+        <button id="enter" class="enter-button">
+          部屋に入る <span>↗</span>
+        </button>
       </div>
-      <p class="opening-note">NO WORDS NEEDED.</p>
+
     </section>
 
     <section id="room" class="page">
       <div class="room-top">
         <div>
-          <p class="eyebrow">THE ROOM</p>
+          <p class="eyebrow">ROOM</p>
           <h2>今、この場所にある色。</h2>
         </div>
         <p id="participantCount">0 PEOPLE</p>
@@ -45,8 +50,8 @@
 
       <div class="controls">
         <div class="control-heading">
-          <span>01 / COLOUR</span>
-          <span>今の自分の色を選ぶ</span>
+          <span>色を選ぶ</span>
+          <span>今の自分に近い色</span>
         </div>
 
         <div id="themes" class="themes">
@@ -63,15 +68,21 @@
             <input type="color" id="color" value="#C49AD8">
             <span>＋ 色をつくる</span>
           </label>
+
           <input id="colorName" type="text" maxlength="16" placeholder="色に名前をつける">
           <button id="addColor">追加 ↗</button>
         </div>
 
         <div class="control-heading intensity-heading">
-          <span>02 / INTENSITY</span>
+          <span>気持ちの大きさ</span>
           <span id="emotionLabel">ふつう</span>
         </div>
-        <input id="intensity" type="range" min="1" max="5" value="3">
+
+        <div class="intensity-control">
+          <span>小さい</span>
+          <input id="intensity" type="range" min="1" max="5" value="3">
+          <span>大きい</span>
+        </div>
 
         <button id="leave" class="leave-button">部屋を出る</button>
       </div>
@@ -79,7 +90,7 @@
 
     <section id="archive" class="page">
       <div class="archive-top">
-        <p class="eyebrow">COLOUR ARCHIVE</p>
+        <p class="eyebrow">ARCHIVE</p>
         <h2>残っていく色。</h2>
         <p>ここに残された色は、消えない。</p>
       </div>
